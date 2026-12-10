@@ -34,7 +34,7 @@ flowchart LR
     style E fill:#0f172a,stroke:#34d399,stroke-width:2px,color:#f8fafc
     style F fill:#042f2e,stroke:#00ffaa,stroke-width:2px,color:#ecfdf5
 
-(```)
+
 ### Core Engineering Deliverables
 
 | Deliverable Scope | Focus Architecture | Turnaround | Tier |
@@ -46,7 +46,7 @@ flowchart LR
 
 
 ---
-(```)
+
 ### Why Teams Ship With Nexalytics AI
 - **🎯Fixed Scope, Fixed Turnaround:** Transparent sprint pricing from `$499` (`48 Hours`) to `$1,999` (`7 Days`) with zero scope creep.
 - **⚡100% Async Execution:** Written architectural teardowns, optional 24-hour staging dry-runs, and fixed-scope delivery with zero discovery calls required.
@@ -55,7 +55,7 @@ flowchart LR
 
 
 ---
-(```)
+
 ### Architectural Performance Benchmarks
 
 ```text
@@ -65,7 +65,6 @@ Throughput Engine    ::  Async multi-tenant worker microservices with non-blocki
 Deliverable Standard ::  Clean, modular, production-ready repositories with zero lock-in
 
 
-(```)
 ### Sprint & Execution Protocol
 
 ```text
