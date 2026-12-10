@@ -21,11 +21,11 @@
 
 ```mermaid
 flowchart LR
-    A["🔌 Inbound Ingress<br/>(Chat · Email · Webhooks · API)"] --> B{"🛡️ Deterministic AST<br/>Schema Gate (< 4.2ms)"}
-    B -- "Valid Payload" --> C["⚙️ Idempotent Worker<br/>& State Checkpoint Store"]
-    B -- "Drift / Injection" --> D["🚫 Quarantined & Logged<br/>(Zero Core DB Writes)"]
-    C --> E["📊 Telemetry & Live<br/>Reconciliation Engine"]
-    E --> F["📦 Clean Repo & CI<br/>Harness Handover"]
+    A["Inbound Ingress: Chat, Email, Webhooks, API"] --> B{"Deterministic AST Schema Gate (< 4.2ms)"}
+    B -- "Valid Payload" --> C["Idempotent Worker & State Checkpoint Store"]
+    B -- "Drift / Injection" --> D["Quarantined & Logged (Zero Core DB Writes)"]
+    C --> E["Telemetry & Live Reconciliation Engine"]
+    E --> F["Clean Repo & CI Harness Handover"]
 
     style A fill:#0f172a,stroke:#38bdf8,stroke-width:2px,color:#f8fafc
     style B fill:#042f2e,stroke:#10b981,stroke-width:2px,color:#ecfdf5
@@ -33,7 +33,6 @@ flowchart LR
     style D fill:#450a0a,stroke:#f87171,stroke-width:2px,color:#fef2f2
     style E fill:#0f172a,stroke:#34d399,stroke-width:2px,color:#f8fafc
     style F fill:#042f2e,stroke:#00ffaa,stroke-width:2px,color:#ecfdf5
-
 
 
 ### Core Engineering Deliverables
