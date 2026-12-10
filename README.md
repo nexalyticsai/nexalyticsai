@@ -9,8 +9,6 @@
 [![POC Hub](https://img.shields.io/badge/7--DAY_POC_SANDBOX-ACCESS_HUB-00FFAA?style=for-the-badge&logo=notion&logoColor=0A0F1C)](https://shine-rayon-459.notion.site/Nexalytics-AI-Architecture-7-Day-POC-Hub-3e6b247e791b80eaa94ef0f426086dac)
 [![Governance](https://img.shields.io/badge/GAIGI_CONNECT-GENEVA_AI_SUMMIT_2027-0F766E?style=for-the-badge&logo=shield&logoColor=FFFFFF)](https://nexalytics-ai-eta.vercel.app/)
 
-<br/>
-
 | ⚡ **< 4.2ms** | 🛡️ **100%** | 🚀 **48h – 7d** | 🔒 **0% Lock-In** |
 | :---: | :---: | :---: | :---: |
 | Deterministic AST Gate | Pre-Commit Schema Integrity | Fixed-Scope Async Sprints | Full Repo & IP Handover |
@@ -35,4 +33,3 @@ flowchart LR
     style D fill:#450a0a,stroke:#f87171,stroke-width:2px,color:#fef2f2
     style E fill:#0f172a,stroke:#34d399,stroke-width:2px,color:#f8fafc
     style F fill:#042f2e,stroke:#00ffaa,stroke-width:2px,color:#ecfdf5
-
