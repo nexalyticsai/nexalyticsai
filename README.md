@@ -27,12 +27,7 @@ flowchart LR
     C --> E["Telemetry & Live Reconciliation Engine"]
     E --> F["Clean Repo & CI Harness Handover"]
 
-    style A fill:#0f172a,stroke:#38bdf8,stroke-width:2px,color:#f8fafc
-    style B fill:#042f2e,stroke:#10b981,stroke-width:2px,color:#ecfdf5
-    style C fill:#0f172a,stroke:#00e5ff,stroke-width:2px,color:#f8fafc
-    style D fill:#450a0a,stroke:#f87171,stroke-width:2px,color:#fef2f2
-    style E fill:#0f172a,stroke:#34d399,stroke-width:2px,color:#f8fafc
-    style F fill:#042f2e,stroke:#00ffaa,stroke-width:2px,color:#ecfdf5
+   
 
 ---
 
