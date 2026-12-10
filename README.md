@@ -33,3 +33,47 @@ flowchart LR
     style D fill:#450a0a,stroke:#f87171,stroke-width:2px,color:#fef2f2
     style E fill:#0f172a,stroke:#34d399,stroke-width:2px,color:#f8fafc
     style F fill:#042f2e,stroke:#00ffaa,stroke-width:2px,color:#ecfdf5
+
+---
+
+### Core Engineering Deliverables
+
+| Deliverable Scope | Focus Architecture | Turnaround | Tier |
+| :--- | :--- | :---: | :---: |
+| **Autonomous Data Analytics** | Star Schema, PostgreSQL, Automated Ingestion, Real-Time DAX & BI Portals | **48 Hours** | `$499` |
+| **Deterministic UI Systems** | Next.js, Production Tailwind CSS, WCAG 2.1 AA Tokens, High-Conversion Flows | **72 Hours** | `$999` |
+| **AI Agent Evaluation Suite** | Deterministic Fuzzing, Trajectory Testing, AST State-Drift Telemetry | **4 Days** | `$1,499` |
+| **Scalable Full-Stack AI MVP** | Multi-Tenant Async FastAPI, pgvector RAG, Dockerized Deployments | **7 Days** | `$1,999` |
+
+
+---
+
+### Why Teams Ship With Nexalytics AI
+- **🎯Fixed Scope, Fixed Turnaround:** Transparent sprint pricing from `$499` (`48 Hours`) to `$1,999` (`7 Days`) with zero scope creep.
+- **⚡100% Async Execution:** Written architectural teardowns, optional 24-hour staging dry-runs, and fixed-scope delivery with zero discovery calls required.
+- **🧱Production-First Engineering:** Built for deterministic behavior, schema safety, and clean handoff—never fragile demo scripts.
+- **🔑Zero Vendor Lock-In:** Full source ownership, modular repositories, and documented architecture out of the box.
+
+
+---
+
+### Architectural Performance Benchmarks
+
+```text
+Validation Latency   ::  < 4.2ms (Deterministic AST Parser vs 450ms runtime eval loops)
+Schema Integrity     ::  100% pre-commit JSON schema validation prior to core DB writes
+Throughput Engine    ::  Async multi-tenant worker microservices with non-blocking queue isolates
+Deliverable Standard ::  Clean, modular, production-ready repositories with zero lock-in
+
+
+
+### Sprint & Execution Protocol
+
+```text
+Phase 01 — Optional 24-Hour Async Dry-Run: Sanitized schema, webhook payload, or query-plan audit delivered as a written 1-page architectural teardown within 24 hours—zero calls and zero production database credentials required.
+
+Phase 02 — Deterministic Build, AST Fuzzing & CI Verification: Every sprint ships with pre-commit schema validation gates, idempotent state checkpoints, and reproducible CI test suites across Python, FastAPI, PostgreSQL, Next.js, and Power BI workflows.
+
+Phase 03 — Full Repository, Runbook & IP Handover (48h – 7d): Complete Git commit history, modular source code, Docker deployment configs, and architecture documentation transferred directly to your team with zero ongoing retainer lock-in.
+
+### 🚀 Launch Live AST Sandbox →  •  📘 Open 7-Day POC Hub →  •  ✉️ Direct Async Desk: nexalytics.ai@gmail.com
