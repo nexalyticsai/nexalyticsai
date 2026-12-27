@@ -59,18 +59,18 @@ flowchart LR
 
 ## Why Teams Ship With Nexalytics AI
 
-- **🎯 Fixed Scope, Fixed Turnaround:** Transparent sprint pricing from `$499` (`48 Hours`) to `$1,999` (`7 Days`) with zero scope creep.
-- **⚡ 100% Async Execution:** Written architectural teardowns, optional 24-hour staging dry-runs, and fixed-scope delivery with zero discovery calls required.
-- **🧱 Production-First Engineering:** Built for deterministic behavior, schema safety, and clean handoff—never fragile demo scripts.
-- **🔑 Zero Vendor Lock-In:** Full source ownership, modular repositories, and documented architecture out of the box.
+- **🎯 Fixed Scope, Fixed Turnaround:** Defined deliverables and timelines (`48 Hours` to `7 Days`) scoped privately prior to kickoff, with zero scope creep. 
+- **⚡ 100% Async Execution:** Written architectural teardowns, optional 24-hour staging dry-runs, and end-to-end delivery without discovery calls.
+- **🧱 Production-First Engineering:** Deterministic behavior, schema safety, and clean handoff—built for live workloads rather than demo scripts.
+- **🔑 Zero Vendor Lock-In:** Full source ownership, modular repositories, and documented architecture on handover.
 
 ---
 
 ## Architectural Performance Benchmarks
 
 ```text
-Validation Latency   ::  < 4.2ms (Deterministic AST Parser vs 450ms runtime eval loops)
-Schema Integrity     ::  100% pre-commit JSON schema validation prior to core DB writes
+Validation Latency   ::  < 4.2ms (Deterministic AST parser vs. ~450ms runtime
+Schema Integrity     ::  100% pre-commit JSON schema validation prior to core DB
 Throughput Engine    ::  Async multi-tenant worker microservices with non-blocking queue isolates
 Deliverable Standard ::  Clean, modular, production-ready repositories with zero lock-in
 ```
