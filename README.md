@@ -79,13 +79,11 @@ Deliverable Standard ::  Clean, modular, production-ready repositories with zero
 
 ## Sprint & Execution Protocol
 
-```text
-Phase 01 — Optional 24-Hour Async Dry-Run: Sanitized schema, webhook payload, or query-plan audit delivered as a written 1-page architectural teardown within 24 hours—zero calls and zero production database credentials required.
-
-Phase 02 — Deterministic Build, AST Fuzzing & CI Verification: Every sprint ships with pre-commit schema validation gates, idempotent state checkpoints, and reproducible CI test suites across Python, FastAPI, PostgreSQL, Next.js, and Power BI workflows.
-
-Phase 03 — Full Repository, Runbook & IP Handover (48h – 7d): Complete Git commit history, modular source code, Docker deployment configs, and architecture documentation transferred directly to your team with zero ongoing retainer lock-in.
-```
+| Phase | Timeline | Deliverable |
+| :--- | :--- | :---: |
+|**01 · Async Dry-Run (Optional)**| `24 Hours` | Written 1-page architectural teardown of a sanitized schema, webhook payload, or query plan. Zero calls and zero production database credentials required. |
+|**02 · Build & CI Verification**| `48h – 7d` | Pre-commit schema validation gates, idempotent state checkpoints, and reproducible CI test suites across Python, FastAPI, PostgreSQL, Next.js, and Power BI workflows. |
+|**03 · Handover & IP Transfer**| `Completion` | Full Git commit history, modular source code, Docker deployment configs, and architecture runbooks transferred directly with zero ongoing retainer lock-in. |
 
 ---
 
