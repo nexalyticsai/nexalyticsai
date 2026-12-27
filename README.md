@@ -1,8 +1,8 @@
 <div align="center">
 
-# NEXALYTICS AI // SYSTEMS ARCHITECTURE
+# NEXALYTICS AI
 
-**Autonomous Systems Architecture · Deterministic Evaluation Engines · Sub-5ms Runtime Guardrails**
+**Systems Architecture · Deterministic Evaluation · Pre-Execution Guardrails**
 
 [![Website](https://img.shields.io/badge/PRODUCTION_PORTAL-NEXALYTICS--AI-00E5FF?style=for-the-badge&logo=vercel&logoColor=0A0F1C)](https://nexalytics-ai-eta.vercel.app/)
 [![GitHub Repo](https://img.shields.io/badge/OPEN_SOURCE_DEMO-EVAL--GATE--DEMO-181717?style=for-the-badge&logo=github&logoColor=FFFFFF)](https://github.com/nexalyticsai/eval-gate-demo)
@@ -10,7 +10,7 @@
 [![POC Hub](https://img.shields.io/badge/7--DAY_POC_SANDBOX-ACCESS_HUB-00FFAA?style=for-the-badge&logo=notion&logoColor=0A0F1C)](https://shine-rayon-459.notion.site/Nexalytics-AI-Architecture-7-Day-POC-Hub-3e6b247e791b80eaa94ef0f426086dac)
 [![Governance](https://img.shields.io/badge/GAIGI_CONNECT-GENEVA_AI_SUMMIT_2027-0F766E?style=for-the-badge&logo=shield&logoColor=FFFFFF)](https://nexalytics-ai-eta.vercel.app/)
 
-| ⚡ **< 4.2ms** | 🛡️ **100%** | 🚀 **48h – 7d** | 🔒 **0% Lock-In** |
+| `< 4.2ms` | `100%` | `48h – 7d` | `0% Lock-In` |
 | :---: | :---: | :---: | :---: |
 | Deterministic AST Gate | Pre-Commit Schema Integrity | Fixed-Scope Async Sprints | Full Repo & IP Handover |
 
@@ -36,24 +36,24 @@ flowchart LR
     C --> E["Telemetry & Live Reconciliation Engine"]
     E --> F["Clean Repo & CI Harness Handover"]
 
-    style A fill:#0f172a,stroke:#38bdf8,stroke-width:2px,color:#f8fafc
-    style B fill:#042f2e,stroke:#10b981,stroke-width:2px,color:#ecfdf5
-    style C fill:#0f172a,stroke:#00e5ff,stroke-width:2px,color:#f8fafc
-    style D fill:#450a0a,stroke:#f87171,stroke-width:2px,color:#fef2f2
-    style E fill:#0f172a,stroke:#34d399,stroke-width:2px,color:#f8fafc
-    style F fill:#042f2e,stroke:#00ffaa,stroke-width:2px,color:#ecfdf5
-```
+    style A fill:#0f172a,stroke:#38bdf8,stroke-width:1.5px,color:#f8fafc
+    style B fill:#042f2e,stroke:#10b981,stroke-width:1.5px,color:#ecfdf5
+    style C fill:#0f172a,stroke:#00e5ff,stroke-width:1.5px,color:#f8fafc
+    style D fill:#450a0a,stroke:#f87171,stroke-width:1.5px,color:#fef2f2
+    style E fill:#0f172a,stroke:#34d399,stroke-width:1.5px,color:#f8fafc
+    style F fill:#042f2e,stroke:#00ffaa,stroke-width:1.5px,color:#ecfdf5
+    ```
 
 ---
 
 ## Core Engineering Deliverables
 
-| Deliverable Scope | Focus Architecture | Turnaround | Tier |
+| Deliverable Scope | Focus Architecture | Turnaround | Engagement |
 | :--- | :--- | :---: | :---: |
-| **Autonomous Data Analytics** | Star Schema, PostgreSQL, Automated Ingestion, Real-Time DAX & BI Portals | **48 Hours** | `$499` |
-| **Deterministic UI Systems** | Next.js, Production Tailwind CSS, WCAG 2.1 AA Tokens, High-Conversion Flows | **72 Hours** | `$999` |
-| **AI Agent Evaluation Suite** | Deterministic Fuzzing, Trajectory Testing, AST State-Drift Telemetry | **4 Days** | `$1,499` |
-| **Scalable Full-Stack AI MVP** | Multi-Tenant Async FastAPI, pgvector RAG, Dockerized Deployments | **7 Days** | `$1,999` |
+| **Autonomous Data Analytics** | Star Schema, PostgreSQL, Automated Ingestion, Real-Time DAX & BI Portals | **48 Hours** | `Fixed-Scope` |
+| **Deterministic UI/UX Systems** | Next.js, Production Tailwind CSS, WCAG 2.1 AA Tokens, High-Conversion Flows | **72 Hours** | `Fixed-Scope` |
+| **AI Agent Evaluation Suite** | Deterministic Fuzzing, Trajectory Testing, AST State-Drift Telemetry | **4 Days** | `Fixed-Scope` |
+| **Scalable Full-Stack AI MVP** | Multi-Tenant Async FastAPI, pgvector RAG, Dockerized Deployments | **7 Days** | `Fixed-Scope` |
 
 ---
 
