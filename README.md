@@ -90,5 +90,7 @@ Deliverable Standard ::  Clean, modular, production-ready repositories with zero
 <div align="center">
 
 **[🚀 Launch Live AST Sandbox →](https://nexalytics-ai-eta.vercel.app/#sandbox)** &nbsp;•&nbsp; **[📘 Open 7-Day POC Hub →](https://shine-rayon-459.notion.site/Nexalytics-AI-Architecture-7-Day-POC-Hub-3e6b247e791b80eaa94ef0f426086dac)** &nbsp;•&nbsp; **[✉️ Direct Async Desk: nexalytics.ai@gmail.com](mailto:nexalytics.ai@gmail.com)**
+---
+*Maintained by **Deepak Kumar** ([@Deepakkumar7774](https://github.com/Deepakkumar7774)) — Systems & Data Architect*
 
 </div>
